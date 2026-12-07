@@ -1,5 +1,9 @@
 # KIRA 🐾 — A 9-Channel Mechanical Desktop Cat Robot (ESP32-P4 + Custom eFuse Carrier + Modular Swappable Shell)
 
+<p align="center">
+  <b>English</b> | <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
 ![Platform](https://img.shields.io/badge/MCU-ESP32--P4%20%2B%20ESP32--C6-blue)
 ![Actuators](https://img.shields.io/badge/Motion-9x%20Hardware%20MCPWM-orange)
 ![Vision](https://img.shields.io/badge/Camera-OV5647%20In--Eye-green)
